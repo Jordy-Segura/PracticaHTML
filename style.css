@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(241, 232, 220);
+}
+fieldset, button {
+    background-color: rgb(184, 233, 236);
+}
+
+h2 {
+    color: rgb(247, 8, 8);
+}
+input{
+    background-color: rgb(241, 232, 220);
+}
+p, legend{
+    font-size: large;
+    font-family: sans-serif;
+}
